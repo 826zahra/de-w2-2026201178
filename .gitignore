@@ -1,0 +1,5 @@
+*.csv
+*.jsonl
+*.parquet
+__pycache__/
+!cleaning_log.csv
